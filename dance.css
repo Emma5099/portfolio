@@ -97,8 +97,15 @@
     aspect-ratio: 720 / 800; object-fit: cover; background: #000; margin: 0 auto;
     border-radius: 4px;
 }
-.body-museum-process { max-width: 420px; }
-.body-museum-process video { aspect-ratio: 1 / 1; object-fit: cover; }
+.body-museum-process { max-width: 280px; }
+.body-museum-process video {
+    aspect-ratio: 9 / 16;
+    object-fit: cover;
+    width: 100%;
+    height: auto;
+    display: block;
+    background: #000;
+}
 
 .ai-next-project {
     display: inline-flex;
