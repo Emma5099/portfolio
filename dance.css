@@ -107,6 +107,21 @@
     background: #000;
 }
 
+.body-museum-steps {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    width: 100%;
+}
+.body-museum-steps img {
+    display: block; width: 100%; height: auto;
+    aspect-ratio: 1 / 1; object-fit: cover; background: #f1efeb; cursor: zoom-in;
+}
+@media (max-width: 900px) {
+    .body-museum-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+    .body-museum-steps { grid-template-columns: 1fr; }
+}
+
 .ai-next-project {
     display: inline-flex;
     align-items: center;

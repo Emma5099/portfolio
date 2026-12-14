@@ -355,10 +355,33 @@
                     <div class="m2d-strip" data-tabs>
                         <div class="m2d-toggles">
                             <button type="button" class="m2d-toggle" aria-expanded="false" aria-controls="body-museum-process">Watch the process video <span aria-hidden="true">+</span></button>
+                            <button type="button" class="m2d-toggle" aria-expanded="false" aria-controls="body-museum-steps">Check the different steps <span aria-hidden="true">+</span></button>
                         </div>
                         <div class="m2d-panel" id="body-museum-process" hidden>
                             <figure class="m2d-explain body-museum-process">
                                 <video src="videos/body-museum-process.mp4" poster="images/body-museum-process-poster.jpg" controls playsinline preload="none"></video>
+                            </figure>
+                        </div>
+                        <div class="m2d-grid body-museum-steps" id="body-museum-steps" hidden>
+                            <figure>
+                                <img src="images/body-museum-step1.jpg" alt="Circular museum room generated in Blender" loading="lazy">
+                                <figcaption><b>01</b>Generate a circular room in Blender</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/body-museum-step2.jpg" alt="Orange wireframe dummies placed in each era booth" loading="lazy">
+                                <figcaption><b>02</b>Add dummies for each era</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/body-museum-step3.jpg" alt="1960s reference photo next to a 3D body model" loading="lazy">
+                                <figcaption><b>03</b>Use reference pics for each era</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/body-museum-step4.jpg" alt="Shaping a body mesh in Blender with a reference" loading="lazy">
+                                <figcaption><b>04</b>Shape each body type with a reference pic</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/body-museum-step5.jpg" alt="Finished museum rooms with Rubens, Victorian and Gibson Girl exhibits" loading="lazy">
+                                <figcaption><b>05</b>Final museum rooms</figcaption>
                             </figure>
                         </div>
                         <span class="ai-next-project" aria-hidden="true">Next project <span>↓</span></span>
@@ -528,7 +551,7 @@
             });
             v.addEventListener('ended', function () { v.currentTime = 0; });
         })();
-        document.querySelectorAll('.sim-steps img').forEach(function (img) {
+        document.querySelectorAll('.sim-steps img, .body-museum-steps img').forEach(function (img) {
             img.addEventListener('click', function () { if (window.openLightbox) openLightbox(img.src, img.alt); });
         });
         // Project toggles: one panel open at a time, click again to close, closed by default
