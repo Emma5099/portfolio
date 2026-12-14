@@ -187,3 +187,46 @@ body.dark-theme .bar { background: var(--w-ink); }
 @media (max-width: 640px) {
     .ai-sort { right: 20px; top: calc(48px + 2px); font-size: 0.6rem; gap: 6px; }
 }
+
+
+/* Creative tech — social share note */
+.ai-social-share {
+    max-width: 42rem;
+    margin: 8px auto 0;
+    padding: 36px 0 8px;
+    text-align: center;
+    border-top: 1px solid var(--w-line);
+}
+.ai-social-share-label {
+    font-family: 'Space Mono', ui-monospace, Menlo, monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--w-ink-soft);
+    margin: 0 0 12px;
+    opacity: 0.75;
+}
+.ai-social-share p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #2a2a2a;
+}
+.ai-social-share a {
+    color: var(--w-ink);
+    text-decoration: underline;
+    text-decoration-color: rgba(20, 20, 20, 0.28);
+    text-underline-offset: 3px;
+}
+.ai-social-share a:hover {
+    text-decoration-color: var(--w-ink);
+}
+.about-text-col a {
+    color: var(--w-ink);
+    text-decoration: underline;
+    text-decoration-color: rgba(20, 20, 20, 0.28);
+    text-underline-offset: 3px;
+}
+.about-text-col a:hover {
+    text-decoration-color: var(--w-ink);
+}
