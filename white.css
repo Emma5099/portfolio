@@ -73,3 +73,65 @@ body.dark-theme .bar { background: var(--w-ink); }
 .lightbox-close, .lightbox-caption { color: var(--w-ink); }
 .lightbox-close:hover { color: #000; }
 .lightbox-img { box-shadow: none; }
+
+/* Mobile menu: pure white overlay (never cream) */
+@media (max-width: 640px) {
+    body.dark-theme nav,
+    body.light-theme nav,
+    nav {
+        background: #ffffff;
+    }
+    body.dark-theme nav a,
+    body.light-theme nav a,
+    nav a {
+        color: var(--w-ink);
+    }
+    body.dark-theme nav a.active,
+    body.dark-theme nav a:hover,
+    body.light-theme nav a.active,
+    body.light-theme nav a:hover {
+        color: #000;
+    }
+    body.dark-theme .bar,
+    body.light-theme .bar {
+        background: var(--w-ink);
+    }
+}
+
+/* Mobile layout polish */
+@media (max-width: 900px) {
+    .ai-projects {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+    .ai-profile-links {
+        gap: 28px;
+        flex-wrap: wrap;
+    }
+    .ai-next-project {
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 640px) {
+    .ai-projects {
+        padding: calc(48px + 8px) 20px 56px;
+        gap: 36px;
+    }
+    .ai-project-item {
+        margin-bottom: 28px;
+        padding-bottom: 28px;
+    }
+    .ai-project-desc-col {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+    .body-museum-project {
+        margin-top: 40px;
+        padding-top: 12px;
+    }
+    .ai-projects > .body-museum-project + .surviwal-project {
+        margin-top: 0;
+    }
+}

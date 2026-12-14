@@ -1390,6 +1390,32 @@ body.light-theme .bar { background: #1a1a1a; }
         gap: 48px;
     }
 
+    .ai-projects {
+        padding: calc(56px + 12px) 28px 72px;
+        gap: 48px;
+    }
+
+    .ai-project-item,
+    .ai-project-item--reversed {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        margin-bottom: 40px;
+        padding-bottom: 40px;
+    }
+
+    .ai-project-video-wrap video,
+    .ai-project-gif {
+        max-width: 100%;
+    }
+
+    .ai-project-title {
+        font-size: 1.2em;
+    }
+
+    .m2d-toggles {
+        justify-content: flex-start;
+    }
+
     .article-featured-body {
         grid-template-columns: 1fr;
         gap: 32px;
@@ -1408,7 +1434,7 @@ body.light-theme .bar { background: #1a1a1a; }
 @media (max-width: 640px) {
     .menu-toggle { display: block; }
 
-    header { padding: 19x 20px; }
+    header { padding: 16px 20px; }
 
     nav {
         position: fixed;
@@ -1421,8 +1447,8 @@ body.light-theme .bar { background: #1a1a1a; }
         z-index: 150;
     }
 
-    body.dark-theme nav { background: rgba(0,0,0,0.97); }
-    body.light-theme nav { background: rgba(252,232,228,0.97); }
+    body.dark-theme nav,
+    body.light-theme nav { background: #ffffff; }
 
     nav.open {
         transform: translateX(0);

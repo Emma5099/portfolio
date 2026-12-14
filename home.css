@@ -228,3 +228,14 @@
 #home .hm-wordmark img { width: clamp(150px, min(26vw, 26vh), 340px); }
 #home .hm-hook { font-size: clamp(1.8rem, min(4vw, 6vh), 3.6rem); }
 #home .hm-bio { font-size: clamp(.95rem, 2.1vh, 1.1rem); }
+
+@media (max-width: 640px) {
+    #home { padding-top: 64px; }
+    #home .hm-clip video {
+        max-width: 100%;
+        max-height: min(42vh, 320px);
+    }
+    #home .hm-hook {
+        font-size: clamp(1.35rem, 6.5vw, 1.85rem);
+    }
+}
