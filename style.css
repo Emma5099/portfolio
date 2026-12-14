@@ -638,7 +638,7 @@ body.light-theme .bar { background: #1a1a1a; }
 }
 
 #articles .light-section-inner {
-    padding-top: 20px;
+    padding-top: calc(64px + 48px);
 }
 
 .article-featured-title {
