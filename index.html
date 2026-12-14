@@ -340,8 +340,14 @@
             <!-- Projects -->
             <div class="ai-projects" id="ai-projects">
 
+                <div class="ai-sort" role="group" aria-label="Order projects">
+                    <button type="button" class="ai-sort-btn is-active" data-sort="success" aria-pressed="true">success</button>
+                    <span class="ai-sort-sep" aria-hidden="true">·</span>
+                    <button type="button" class="ai-sort-btn" data-sort="date" aria-pressed="false">date</button>
+                </div>
+
                 <!-- Project: The Body Museum -->
-                <div class="ai-project-item left-image body-museum-project">
+                <div class="ai-project-item left-image body-museum-project" data-success="1" data-date="2026-12-03">
                     <div class="ai-project-video-wrap">
                         <video src="videos/body-museum.mp4" poster="images/body-museum-poster.jpg" class="body-museum-hero" muted loop playsinline controls preload="metadata" data-autoplay data-playback-rate="0.7"></video>
                     </div>
@@ -389,7 +395,7 @@
                 </div>
 
                 <!-- Project 0: Music2Dance (FEATURED FIRST) -->
-                <div class="ai-project-item right-image ai-project-item--purple" id="project-music2dance">
+                <div class="ai-project-item right-image ai-project-item--purple" id="project-music2dance" data-success="2" data-date="2026-06-22">
                     <div class="ai-project-video-wrap">
                         <video src="videos/m2d-final.mp4?v=2" poster="images/m2d-final-poster.jpg?v=2" class="ai-project-gif m2d-final" muted loop playsinline controls preload="metadata" data-autoplay></video>
                     </div>
@@ -426,7 +432,7 @@
                 </div>
 
                 <!-- Project: Surviwal -->
-                <div class="ai-project-item left-image surviwal-project">
+                <div class="ai-project-item left-image surviwal-project" data-success="3" data-date="2026-12-13">
                     <div class="ai-project-video-wrap">
                         <video src="videos/surviwal.mp4" poster="images/surviwal-poster.jpg" class="surviwal-hero" muted loop playsinline controls preload="metadata" data-autoplay></video>
                     </div>
@@ -442,7 +448,7 @@
 
 
                 <!-- Project: Silence in Manhattan -->
-                <div class="ai-project-item right-image sim-project">
+                <div class="ai-project-item right-image sim-project" data-success="4" data-date="2026-09-09">
                     <div class="ai-project-video-wrap">
                         <video src="videos/silence-result.mp4" poster="images/silence-result-poster.jpg" class="sim-result" muted loop playsinline preload="metadata" data-autoplay></video>
                     </div>
@@ -479,7 +485,7 @@
                 </div>
 
                 <!-- Project 1: Music Generator -->
-                <div class="ai-project-item left-image ai-project-item--purple">
+                <div class="ai-project-item left-image ai-project-item--purple" data-success="5" data-date="2026-02-01">
                     <div class="ai-project-video-wrap">
                         <video controls playsinline>
                             <source src="videos/music-generator.mov" type="video/mp4">
@@ -628,6 +634,62 @@
             }
             if (!place()) new MutationObserver(function (m, o) { if (place()) o.disconnect(); }).observe(g, { childList: true });
         })();
+
+        // AI projects: subtle success / date ordering
+        (function sortAiProjects() {
+            var root = document.getElementById('ai-projects');
+            if (!root) return;
+            var buttons = root.querySelectorAll('.ai-sort-btn');
+            var links = root.querySelector('.ai-profile-links');
+
+            function applyLayout() {
+                var items = Array.prototype.slice.call(root.querySelectorAll('.ai-project-item'));
+                items.forEach(function (el, i) {
+                    var left = i % 2 === 0;
+                    el.classList.toggle('left-image', left);
+                    el.classList.toggle('right-image', !left);
+                    el.classList.remove('reveal-left', 'reveal-right', 'reveal', 'is-visible');
+                    el.classList.add(left ? 'reveal-left' : 'reveal-right');
+                    el.style.transitionDelay = (i * 0.08) + 's';
+                    // force reflow then reveal if in view
+                    void el.offsetWidth;
+                    var rect = el.getBoundingClientRect();
+                    if (rect.top < window.innerHeight && rect.bottom > 0) {
+                        requestAnimationFrame(function () { el.classList.add('is-visible'); });
+                    } else {
+                        el.classList.add('is-visible');
+                    }
+                });
+            }
+
+            function sortBy(mode) {
+                var items = Array.prototype.slice.call(root.querySelectorAll('.ai-project-item'));
+                items.sort(function (a, b) {
+                    if (mode === 'date') {
+                        return (b.getAttribute('data-date') || '').localeCompare(a.getAttribute('data-date') || '');
+                    }
+                    return Number(a.getAttribute('data-success') || 0) - Number(b.getAttribute('data-success') || 0);
+                });
+                items.forEach(function (el) {
+                    if (links) root.insertBefore(el, links);
+                    else root.appendChild(el);
+                });
+                applyLayout();
+            }
+
+            buttons.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    if (btn.classList.contains('is-active')) return;
+                    buttons.forEach(function (b) {
+                        var on = b === btn;
+                        b.classList.toggle('is-active', on);
+                        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+                    });
+                    sortBy(btn.getAttribute('data-sort'));
+                });
+            });
+        })();
+
         // Clips with data-autoplay play only while they are on screen
         (function playInView() {
             var vids = document.querySelectorAll('video[data-autoplay]');

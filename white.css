@@ -135,3 +135,55 @@ body.dark-theme .bar { background: var(--w-ink); }
         margin-top: 0;
     }
 }
+
+
+/* AI project order — subtle top-right toggle */
+.ai-projects { position: relative; }
+.ai-sort {
+    position: absolute;
+    top: calc(64px + 8px);
+    right: 80px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Space Mono', ui-monospace, Menlo, monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+.ai-sort-btn {
+    appearance: none;
+    background: none;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    color: var(--w-ink-soft);
+    opacity: 0.45;
+    transition: opacity 0.25s ease, color 0.25s ease;
+    font: inherit;
+    letter-spacing: inherit;
+    text-transform: inherit;
+}
+.ai-sort-btn:hover { opacity: 0.75; color: var(--w-ink); }
+.ai-sort-btn.is-active {
+    opacity: 0.7;
+    color: var(--w-ink);
+}
+.ai-sort-sep {
+    color: var(--w-ink-soft);
+    opacity: 0.35;
+    user-select: none;
+}
+.ai-sort-btn:focus-visible {
+    outline: 1px solid var(--w-ink);
+    outline-offset: 3px;
+    opacity: 0.85;
+}
+@media (max-width: 900px) {
+    .ai-sort { right: 28px; top: calc(56px + 4px); }
+}
+@media (max-width: 640px) {
+    .ai-sort { right: 20px; top: calc(48px + 2px); font-size: 0.6rem; gap: 6px; }
+}
