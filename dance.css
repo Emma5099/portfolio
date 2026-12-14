@@ -85,7 +85,15 @@
 .m2d-panel .m2d-explain { margin: 0 auto; }
 
 /* BODY MUSEUM — square collage + square process (same toggle pattern) */
-.body-museum-project { align-items: start; }
+.body-museum-project {
+    align-items: start;
+    margin-top: 28px;          /* sit a bit lower under the AI header */
+    margin-bottom: 16px;
+    padding-bottom: 24px;
+}
+.body-museum-project .m2d-strip {
+    margin-top: 16px;          /* less empty air under the process toggle */
+}
 .body-museum-collage {
     display: grid;
     grid-template-columns: 1.35fr 1fr;
@@ -107,8 +115,14 @@
 .body-museum-process { max-width: 420px; }
 .body-museum-process video { aspect-ratio: 1 / 1; object-fit: cover; }
 
-/* SURVIWAL — square still */
-.surviwal-project { align-items: start; }
+/* SURVIWAL — square still; tighter gap after museum */
+.surviwal-project {
+    align-items: start;
+    margin-top: 0;
+    margin-bottom: 80px;
+    padding-top: 0;
+    padding-bottom: 80px;
+}
 .surviwal-project .ai-project-video-wrap { max-width: 400px; margin: 0 auto; }
 .surviwal-project .ai-project-still {
     display: block; width: 100%; max-width: none; height: auto;
@@ -118,9 +132,15 @@
 .surviwal-project .ai-project-title { color: #111; }
 .surviwal-project em { font-style: italic; color: #111; }
 
+/* Kill the shared 80px flex gap between these two neighbors */
+.ai-projects > .body-museum-project + .surviwal-project {
+    margin-top: -48px;
+}
+
 @media (max-width: 900px) {
     .body-museum-project,
     .surviwal-project { grid-template-columns: 1fr; gap: 28px; }
     .body-museum-collage,
     .surviwal-project .ai-project-video-wrap { max-width: none; }
+    .ai-projects > .body-museum-project + .surviwal-project { margin-top: -24px; }
 }
