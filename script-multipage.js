@@ -158,7 +158,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // ── Hash routing on load ──────────────────────────────────────────
     const hash = window.location.hash.replace('#', '');
-    const validTabs = ['home', 'music', 'paint', 'ai-art', 'articles', 'about'];
+    const validTabs = ['home', 'ai-art', 'music', 'paint', 'articles', 'about'];
     const initial = validTabs.includes(hash) ? hash : 'home';
     activateTab(initial, false);
 
