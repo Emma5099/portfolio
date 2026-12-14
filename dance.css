@@ -113,10 +113,11 @@
     text-decoration: none;
     border-bottom: 1px solid rgba(17, 17, 17, .3);
     padding: 4px 0;
-    transition: border-color .2s, opacity .2s;
+    pointer-events: none;
+    cursor: default;
+    user-select: none;
 }
 .ai-next-project span { font-size: 1rem; line-height: 1; }
-.ai-next-project:hover { border-bottom-color: #111; opacity: .75; }
 .body-museum-project .m2d-strip {
     display: flex;
     flex-direction: column;
