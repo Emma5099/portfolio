@@ -35,25 +35,15 @@
 .m2d-grid[hidden] { display: none; }
 
 /* final result: square video in the project */
-.ai-project-item--purple .ai-project-video-wrap {
-    max-width: 340px;
-    margin: 0 auto;
-    width: 100%;
-}
 .ai-project-video-wrap video.m2d-final {
-    display: block; width: 100%; max-width: none; height: auto;
-    aspect-ratio: 3 / 4; object-fit: cover; background: #111; margin: 0;
+    display: block; width: 100%; max-width: 340px; height: auto;
+    aspect-ratio: 3 / 4; object-fit: cover; background: #000; margin: 0 auto;
 }
 
 /* SILENCE IN MANHATTAN */
-.sim-project .ai-project-video-wrap {
-    max-width: 560px;
-    margin: 0 auto;
-    width: 100%;
-}
 .sim-project .ai-project-video-wrap video {
-    display: block; width: 100%; max-width: none; height: auto;
-    aspect-ratio: 3 / 2; object-fit: cover; background: #111; margin: 0;
+    display: block; width: 100%; max-width: 560px; height: auto;
+    aspect-ratio: 3 / 2; object-fit: cover; background: #000; margin: 0 auto;
 }
 .sim-project .ai-project-title { color: #111; }
 .sim-project em { font-style: italic; color: #111; }
@@ -102,14 +92,10 @@
     margin-bottom: 16px;
     padding-bottom: 24px;
 }
-.body-museum-project .ai-project-video-wrap {
-    max-width: 400px;
-    margin: 0 auto;
-    width: 100%;
-}
 .body-museum-project .ai-project-video-wrap video.body-museum-hero {
-    display: block; width: 100%; max-width: none; height: auto;
-    aspect-ratio: 720 / 800; object-fit: cover; background: #111; margin: 0;
+    display: block; width: 100%; max-width: 400px; height: auto;
+    aspect-ratio: 720 / 800; object-fit: cover; background: #000; margin: 0 auto;
+    border-radius: 4px;
 }
 .body-museum-process { max-width: 280px; }
 .body-museum-process video {
@@ -118,7 +104,7 @@
     width: 100%;
     height: auto;
     display: block;
-    background: #111;
+    background: #000;
 }
 
 .body-museum-steps {
@@ -169,11 +155,11 @@
     padding-top: 0;
     padding-bottom: 80px;
 }
-.surviwal-project .ai-project-video-wrap { max-width: 560px; margin: 0 auto; width: 100%; }
+.surviwal-project .ai-project-video-wrap { max-width: 560px; margin: 0 auto; }
 .surviwal-project .ai-project-video-wrap video.surviwal-hero {
     display: block; width: 100%; max-width: none; height: auto;
     aspect-ratio: 960 / 624; object-fit: cover; object-position: center;
-    background: #111; margin: 0;
+    background: #000; margin: 0; border-radius: 4px;
 }
 .surviwal-project .ai-project-title { color: #111; }
 .surviwal-project em { font-style: italic; color: #111; }
