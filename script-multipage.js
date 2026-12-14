@@ -158,7 +158,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // ── Hash routing on load ──────────────────────────────────────────
     const hash = window.location.hash.replace('#', '');
-    const validTabs = ['home', 'music', 'paint', 'ai-art', 'articles', 'about'];
+    const validTabs = ['home', 'ai-art', 'music', 'paint', 'articles', 'about'];
     const initial = validTabs.includes(hash) ? hash : 'home';
     activateTab(initial, false);
 
@@ -328,7 +328,7 @@ document.addEventListener('DOMContentLoaded', () => {
         el.style.transitionDelay = `${i * 0.1}s`;
     });
     document.querySelectorAll('.ai-project-item').forEach((el, i) => {
-        el.classList.add('reveal');
+        el.classList.add(i % 2 === 0 ? 'reveal-left' : 'reveal-right');
         el.style.transitionDelay = `${i * 0.1}s`;
     });
     document.querySelectorAll('.ai-profile-links').forEach(el => el.classList.add('reveal'));

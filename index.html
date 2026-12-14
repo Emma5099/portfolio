@@ -6,11 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio of Emma Genthon (M-A), AI Engineer and Artist.">
     <meta name="author" content="Emma Genthon">
-    <meta property="og:title" content="M-A — Emma Genthon">
+    <meta property="og:title" content="M-A · Emma Genthon">
     <meta property="og:type" content="website">
     <meta property="og:image" content="images/general_banger.png">
     <meta name="twitter:card" content="summary_large_image">
-    <title>M-A — Emma Genthon</title>
+    <title>M-A · Emma Genthon</title>
     <link rel="icon" type="image/png" href="images/profile-picture.png">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="home.css">
@@ -34,9 +34,9 @@
         <nav id="main-nav">
             <ul>
                 <li><a href="#" data-tab="home" class="active">Home</a></li>
-                <li><a href="#" data-tab="paint">Paintings</a></li>
+                <li><a href="#" data-tab="ai-art">Creative Tech</a></li>
                 <li><a href="#" data-tab="music">Music</a></li>
-                <li><a href="#" data-tab="ai-art">AI</a></li>
+                <li><a href="#" data-tab="paint">Paintings</a></li>
                 <li><a href="#" data-tab="articles">Articles</a></li>
                 <li><a href="#" data-tab="about">About Me</a></li>
             </ul>
@@ -49,7 +49,7 @@
         <section id="home" class="tab-content active light-section">
             <div class="hm-page">
                 <div class="hm-intro">
-                    <h1 class="hm-wordmark"><img src="images/ma-signature.webp" alt="M-A" width="1060" height="672"></h1>
+                    <h1 class="hm-wordmark"><img src="images/ma-signature.png?v=2" alt="M-A" width="554" height="366"></h1>
                     <div class="hm-text">
                         <p class="hm-hook" data-words>Welcome to my portfolio.</p>
                         <p class="hm-bio">Sooooo, basically I'm an <a href="#ai-art" class="hm-link" data-goto="ai-art">AI engineer</a> and also an <a href="#paint" class="hm-link" data-goto="paint">artist</a>. My projects are like a mix of AI, art, <a href="#articles" class="hm-link" data-goto="articles">bias, ethics, ecology and society</a> etc... And I also do <a href="#music" class="hm-link" data-goto="music">music</a>!</p>
@@ -83,8 +83,9 @@
             <div class="about-grid">
                 <div class="about-text-col">
                     <h2 class="about-heading">Hello! I'm M&#8209;A!</h2>
-                    <p>I'm an AI Engineer. I have worked in medical imagery (Siemens Healthineers), extreme compression of transformers, ethics among LLMs (CNRS) and now as a Forward Deployed Engineer.</p>
+                    <p>I'm an AI Engineer. I have worked in medical imagery (Siemens Healthineers), extreme compression of transformers, ethics among LLMs (CNRS) and now as an AI Forward Deployed Engineer at Magellan and Gladia.</p>
                     <p>Apart from the work, I make videos, teach and give speech to help people understand AI and prevent the misuse of it and potential risks with it. As I'm also an artist, I expressed those problematics through my art.</p>
+                    <p>I share my creative tech projects on <a href="https://www.instagram.com/m.dash.aa" target="_blank" rel="noopener">Instagram</a>, <a href="https://www.tiktok.com/@m.dash.aa" target="_blank" rel="noopener">TikTok</a> and <a href="https://www.youtube.com/channel/UCFuuOTOczyOkD5aUUBfKy0A" target="_blank" rel="noopener">YouTube</a>.</p>
                     <p>I compose all my songs in my room, do all the paintings with basic supplies and work in the combination of art and technology on subjects that interests me (ethics, biases, ecology, society, etc.).</p>
                     <p>If you feel that my subjects interest you, you can contact me though:</p>
                     <div class="about-contact-links">
@@ -97,10 +98,9 @@
                     </div>
                 </div>
                 <div class="about-portrait-col">
-                    <img src="images/profile-picture.png" alt="M-A portrait" class="about-profile-img">
-                    <p class="about-portrait-caption">Emma Genthon was born on the 11th of June 1999 in France. She is an AI Engineer and an artist. She combines tech and art to express topics around AI such as ethics, biases, ecology and society.</p>
+                    <img src="images/profile-picture.png?v=3" alt="M-A portrait" class="about-profile-img">
                     <canvas id="ascii-canvas" aria-label="ASCII art portrait" style="display:none;"></canvas>
-                    <img id="ascii-source-img" src="images/pdpwhite.jpg" alt="Portrait" style="display:none;">
+                    <img id="ascii-source-img" src="images/profile-picture.png?v=3" alt="Portrait" style="display:none;">
                 </div>
             </div>
         </section>
@@ -288,11 +288,11 @@
                                 </div>
                                 <div class="carousel-slide-desc" data-index="1">
                                     <span class="carousel-num">02 / 03</span>
-                                    <p>Roughly 3/10 captions were about kids. I found that striking — so many children are exposed online — and (even if we know now the consequences) so I wanted to make that visible.</p>
+                                    <p>Roughly 3/10 captions were about kids. I found that striking: so many children are exposed online, and (even if we know now the consequences) so I wanted to make that visible.</p>
                                 </div>
                                 <div class="carousel-slide-desc" data-index="2">
                                     <span class="carousel-num">03 / 03</span>
-                                    <p>Roughly 3/10 captions were bland, neutral, and barely personal — lines like "made me smile…", "2017…", "Wednesday night": so yeah, we are bland.</p>
+                                    <p>Roughly 3/10 captions were bland, neutral, and barely personal: lines like "made me smile…", "2017…", "Wednesday night": so yeah, we are bland.</p>
                                 </div>
                             </div>
                         </div>
@@ -334,14 +334,68 @@
             </div>
         </section>
 
-        <!-- ══════════════════ AI AND ART ══════════════════ -->
+        <!-- ══════════════════ CREATIVE TECH ══════════════════ -->
         <section id="ai-art" class="tab-content dark-section">
 
             <!-- Projects -->
             <div class="ai-projects" id="ai-projects">
 
-                <!-- Project 0: Music2Dance — FEATURED FIRST -->
-                <div class="ai-project-item ai-project-item--reversed ai-project-item--purple">
+                <div class="ai-sort" role="group" aria-label="Order projects">
+                    <button type="button" class="ai-sort-btn is-active" data-sort="success" aria-pressed="true">success</button>
+                    <span class="ai-sort-sep" aria-hidden="true">·</span>
+                    <button type="button" class="ai-sort-btn" data-sort="date" aria-pressed="false">date</button>
+                </div>
+
+                <!-- Project: The Body Museum -->
+                <div class="ai-project-item left-image body-museum-project" data-success="1" data-date="2026-12-03">
+                    <div class="ai-project-video-wrap">
+                        <video src="videos/body-museum.mp4" poster="images/body-museum-poster.jpg" class="body-museum-hero" muted loop playsinline controls preload="metadata" data-autoplay data-playback-rate="0.7"></video>
+                    </div>
+                    <div class="ai-project-desc-col">
+                        <span class="ai-project-tag">Dec 2026</span>
+                        <h3 class="ai-project-title">The Ideal Is Made Up</h3>
+                        <p>A <strong>walkable virtual museum</strong> built from scratch to show how much the &ldquo;ideal&rdquo; woman&rsquo;s body has shifted through time, from <strong>1600 to 2030</strong>.</p>
+                        <p>One body, reshaped by every era. Visitors walk the rooms, meet the dummies of each decade, and can even <strong>shape the body themselves</strong> in the final interactive room.</p>
+                        <a href="https://thebodymuseum.space/" target="_blank" rel="noopener" class="article-link-pill">Visit thebodymuseum.space &nearr;</a>
+                    </div>
+                    <div class="m2d-strip" data-tabs>
+                        <div class="m2d-toggles">
+                            <button type="button" class="m2d-toggle" aria-expanded="false" aria-controls="body-museum-process">Watch the process video <span aria-hidden="true">+</span></button>
+                            <button type="button" class="m2d-toggle" aria-expanded="false" aria-controls="body-museum-steps">Check the different steps <span aria-hidden="true">+</span></button>
+                        </div>
+                        <div class="m2d-panel" id="body-museum-process" hidden>
+                            <figure class="m2d-explain body-museum-process">
+                                <video src="videos/body-museum-process.mp4" poster="images/body-museum-process-poster.jpg" controls playsinline preload="none"></video>
+                            </figure>
+                        </div>
+                        <div class="m2d-grid body-museum-steps" id="body-museum-steps" hidden>
+                            <figure>
+                                <img src="images/body-museum-step1.jpg" alt="Circular museum room generated in Blender" loading="lazy">
+                                <figcaption><b>01</b>Generate a circular room in Blender</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/body-museum-step2.jpg" alt="Orange wireframe dummies placed in each era booth" loading="lazy">
+                                <figcaption><b>02</b>Add dummies for each era</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/body-museum-step3.jpg" alt="1960s reference photo next to a 3D body model" loading="lazy">
+                                <figcaption><b>03</b>Use reference pics for each era</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/body-museum-step4.jpg" alt="Shaping a body mesh in Blender with a reference" loading="lazy">
+                                <figcaption><b>04</b>Shape each body type with a reference pic</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/body-museum-step5.jpg" alt="Finished museum rooms with Rubens, Victorian and Gibson Girl exhibits" loading="lazy">
+                                <figcaption><b>05</b>Final museum rooms</figcaption>
+                            </figure>
+                        </div>
+                        <span class="ai-next-project" aria-hidden="true">Next project <span>↓</span></span>
+                    </div>
+                </div>
+
+                <!-- Project 0: Music2Dance (FEATURED FIRST) -->
+                <div class="ai-project-item right-image ai-project-item--purple" id="project-music2dance" data-success="2" data-date="2026-06-22">
                     <div class="ai-project-video-wrap">
                         <video src="videos/m2d-final.mp4?v=2" poster="images/m2d-final-poster.jpg?v=2" class="ai-project-gif m2d-final" muted loop playsinline controls preload="metadata" data-autoplay></video>
                     </div>
@@ -377,13 +431,29 @@
                     </div>
                 </div>
 
+                <!-- Project: Surviwal -->
+                <div class="ai-project-item left-image surviwal-project" data-success="3" data-date="2026-12-13">
+                    <div class="ai-project-video-wrap">
+                        <video src="videos/surviwal.mp4" poster="images/surviwal-poster.jpg" class="surviwal-hero" muted loop playsinline controls preload="metadata" data-autoplay></video>
+                    </div>
+                    <div class="ai-project-desc-col">
+                        <span class="ai-project-tag">Dec 2026</span>
+                        <h3 class="ai-project-title">Surviwal</h3>
+                        <p><em>&ldquo;Could I survive in this country?&rdquo;</em></p>
+                        <p>A little <strong>immersive video game</strong> to learn a language through <strong>basic needs</strong> (buying water, ordering food, asking for medicine) by speaking out loud to people in the world, like in real life.</p>
+                        <p>Still a work in progress, but you can already try the first missions.</p>
+                        <a href="https://surviwal.online/" target="_blank" rel="noopener" class="article-link-pill">Play surviwal.online &nearr;</a>
+                    </div>
+                </div>
+
+
                 <!-- Project: Silence in Manhattan -->
-                <div class="ai-project-item sim-project">
+                <div class="ai-project-item right-image sim-project" data-success="4" data-date="2026-09-09">
                     <div class="ai-project-video-wrap">
                         <video src="videos/silence-result.mp4" poster="images/silence-result-poster.jpg" class="sim-result" muted loop playsinline preload="metadata" data-autoplay></video>
                     </div>
                     <div class="ai-project-desc-col">
-                        <span class="ai-project-tag">Interactive website &times; sound map</span>
+                        <span class="ai-project-tag">Sep 2026</span>
                         <h3 class="ai-project-title">Silence in Manhattan</h3>
                         <p><em>&ldquo;New York, I love you but I need some silence right now.&rdquo;</em></p>
                         <p>A project to capture the <strong>noise of the city</strong>. Anyone can drop a pin on the map of Manhattan and attach a sound: upload a file or <strong>record five seconds</strong> of the street around you.</p>
@@ -415,7 +485,7 @@
                 </div>
 
                 <!-- Project 1: Music Generator -->
-                <div class="ai-project-item ai-project-item--purple">
+                <div class="ai-project-item left-image ai-project-item--purple" data-success="5" data-date="2026-02-01">
                     <div class="ai-project-video-wrap">
                         <video controls playsinline>
                             <source src="videos/music-generator.mov" type="video/mp4">
@@ -432,7 +502,12 @@
                 </div>
 
 
-                <!-- Profile links — bottom -->
+                <div class="ai-social-share">
+                    <p class="ai-social-share-label">Also on social</p>
+                    <p>I post creative tech process videos and experiments on <a href="https://www.instagram.com/m.dash.aa" target="_blank" rel="noopener">Instagram</a>, <a href="https://www.tiktok.com/@m.dash.aa" target="_blank" rel="noopener">TikTok</a> and <a href="https://www.youtube.com/channel/UCFuuOTOczyOkD5aUUBfKy0A" target="_blank" rel="noopener">YouTube</a>.</p>
+                </div>
+
+                <!-- Profile links (bottom) -->
                 <div class="ai-profile-links">
                     <a href="https://github.com/Emma5099" target="_blank" rel="noopener" class="ai-profile-link" aria-label="GitHub">
                         <img src="images/gitlogo.png" alt="GitHub">
@@ -487,7 +562,7 @@
             });
             v.addEventListener('ended', function () { v.currentTime = 0; });
         })();
-        document.querySelectorAll('.sim-steps img').forEach(function (img) {
+        document.querySelectorAll('.sim-steps img, .body-museum-steps img').forEach(function (img) {
             img.addEventListener('click', function () { if (window.openLightbox) openLightbox(img.src, img.alt); });
         });
         // Project toggles: one panel open at a time, click again to close, closed by default
@@ -564,6 +639,62 @@
             }
             if (!place()) new MutationObserver(function (m, o) { if (place()) o.disconnect(); }).observe(g, { childList: true });
         })();
+
+        // AI projects: subtle success / date ordering
+        (function sortAiProjects() {
+            var root = document.getElementById('ai-projects');
+            if (!root) return;
+            var buttons = root.querySelectorAll('.ai-sort-btn');
+            var links = root.querySelector('.ai-profile-links');
+
+            function applyLayout() {
+                var items = Array.prototype.slice.call(root.querySelectorAll('.ai-project-item'));
+                items.forEach(function (el, i) {
+                    var left = i % 2 === 0;
+                    el.classList.toggle('left-image', left);
+                    el.classList.toggle('right-image', !left);
+                    el.classList.remove('reveal-left', 'reveal-right', 'reveal', 'is-visible');
+                    el.classList.add(left ? 'reveal-left' : 'reveal-right');
+                    el.style.transitionDelay = (i * 0.08) + 's';
+                    // force reflow then reveal if in view
+                    void el.offsetWidth;
+                    var rect = el.getBoundingClientRect();
+                    if (rect.top < window.innerHeight && rect.bottom > 0) {
+                        requestAnimationFrame(function () { el.classList.add('is-visible'); });
+                    } else {
+                        el.classList.add('is-visible');
+                    }
+                });
+            }
+
+            function sortBy(mode) {
+                var items = Array.prototype.slice.call(root.querySelectorAll('.ai-project-item'));
+                items.sort(function (a, b) {
+                    if (mode === 'date') {
+                        return (b.getAttribute('data-date') || '').localeCompare(a.getAttribute('data-date') || '');
+                    }
+                    return Number(a.getAttribute('data-success') || 0) - Number(b.getAttribute('data-success') || 0);
+                });
+                items.forEach(function (el) {
+                    if (links) root.insertBefore(el, links);
+                    else root.appendChild(el);
+                });
+                applyLayout();
+            }
+
+            buttons.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    if (btn.classList.contains('is-active')) return;
+                    buttons.forEach(function (b) {
+                        var on = b === btn;
+                        b.classList.toggle('is-active', on);
+                        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+                    });
+                    sortBy(btn.getAttribute('data-sort'));
+                });
+            });
+        })();
+
         // Clips with data-autoplay play only while they are on screen
         (function playInView() {
             var vids = document.querySelectorAll('video[data-autoplay]');
@@ -574,7 +705,11 @@
                     else { e.target.pause(); }
                 });
             }, { threshold: 0.25 });
-            vids.forEach(function (v) { io.observe(v); });
+            vids.forEach(function (v) {
+                var rate = parseFloat(v.getAttribute('data-playback-rate') || '');
+                if (rate && rate > 0) v.playbackRate = rate;
+                io.observe(v);
+            });
         })();
     </script>
 </body>

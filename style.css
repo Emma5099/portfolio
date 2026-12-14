@@ -370,9 +370,10 @@ body.light-theme .bar { background: #1a1a1a; }
 /* Portrait image */
 .about-portrait-col {
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     justify-content: center;
-    padding-top: 10px;
+    align-self: center;
+    padding-top: 0;
 }
 
 .about-portrait-caption {
@@ -390,10 +391,14 @@ body.light-theme .bar { background: #1a1a1a; }
 
 .about-profile-img {
     width: 100%;
-    max-width: 420px;
+    max-width: 360px;
     height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center;
     display: block;
-    border-radius: 2px;
+    margin: 0 auto;
+    border-radius: 50%;
     box-shadow: 0 12px 48px rgba(0,0,0,0.6);
 }
 
@@ -638,7 +643,7 @@ body.light-theme .bar { background: #1a1a1a; }
 }
 
 #articles .light-section-inner {
-    padding-top: 20px;
+    padding-top: calc(64px + 48px);
 }
 
 .article-featured-title {
@@ -1057,22 +1062,24 @@ body.light-theme .bar { background: #1a1a1a; }
 
 /* Single project: video left, text right */
 .ai-project-item {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 64px;
+    display: flex;
+    flex-wrap: wrap;
     align-items: center;
+    gap: 50px;
     margin-bottom: 80px;
     padding-bottom: 80px;
     border-bottom: 1px solid rgba(204, 255, 0, 0.08);
 }
 
+.ai-project-item.left-image  { flex-direction: row; }
+.ai-project-item.right-image { flex-direction: row-reverse; }
+
 .ai-project-item:last-of-type {
     border-bottom: none;
 }
 
-/* Reversed: image LEFT, text right (same order, just flip columns) */
 .ai-project-item--reversed {
-    grid-template-columns: 1fr 1fr;
+    flex-direction: row-reverse;
 }
 
 .ai-project-item--purple {
@@ -1127,8 +1134,10 @@ body.light-theme .bar { background: #1a1a1a; }
 .ai-project-gif {
     display: block;
     width: 100%;
-    max-width: 340px;
+    max-width: 400px;
     height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
     border-radius: 4px;
     border: 1px solid rgba(204, 255, 0, 0.15);
     background: #000;
@@ -1152,6 +1161,8 @@ body.light-theme .bar { background: #1a1a1a; }
 }
 
 .ai-project-video-wrap {
+    flex: 1.2;
+    min-width: 0;
     border-radius: 4px;
     overflow: hidden;
     box-shadow: 0 8px 40px rgba(0,0,0,0.6);
@@ -1159,10 +1170,18 @@ body.light-theme .bar { background: #1a1a1a; }
 
 .ai-project-video-wrap video {
     display: block;
-    width: 70%;
+    width: 100%;
+    max-width: 400px;
     height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    background: #000;
+    margin: 0 auto;
 }
 .ai-project-desc-col {
+    flex: 0.8;
+    min-width: 0;
+    padding: 20px 10px;
     font-size: 1.1rem;
     line-height: 1.8;
     color: #c0b8e8;
@@ -1383,6 +1402,42 @@ body.light-theme .bar { background: #1a1a1a; }
         gap: 48px;
     }
 
+    .ai-projects {
+        padding: calc(56px + 12px) 28px 72px;
+        gap: 48px;
+    }
+
+    .ai-project-item,
+    .ai-project-item.left-image,
+    .ai-project-item.right-image,
+    .ai-project-item--reversed {
+        flex-direction: column !important;
+        gap: 28px;
+        margin-bottom: 40px;
+        padding-bottom: 40px;
+    }
+
+    .ai-project-video-wrap,
+    .ai-project-desc-col {
+        flex: none;
+        width: 100%;
+        max-width: none;
+        padding: 0;
+    }
+
+    .ai-project-video-wrap video,
+    .ai-project-gif {
+        max-width: 100%;
+    }
+
+    .ai-project-title {
+        font-size: 1.2em;
+    }
+
+    .m2d-toggles {
+        justify-content: flex-start;
+    }
+
     .article-featured-body {
         grid-template-columns: 1fr;
         gap: 32px;
@@ -1401,7 +1456,7 @@ body.light-theme .bar { background: #1a1a1a; }
 @media (max-width: 640px) {
     .menu-toggle { display: block; }
 
-    header { padding: 19x 20px; }
+    header { padding: 16px 20px; }
 
     nav {
         position: fixed;
@@ -1414,8 +1469,8 @@ body.light-theme .bar { background: #1a1a1a; }
         z-index: 150;
     }
 
-    body.dark-theme nav { background: rgba(0,0,0,0.97); }
-    body.light-theme nav { background: rgba(252,232,228,0.97); }
+    body.dark-theme nav,
+    body.light-theme nav { background: #ffffff; }
 
     nav.open {
         transform: translateX(0);
