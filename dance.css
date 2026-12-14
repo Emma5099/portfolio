@@ -69,3 +69,29 @@
 /* CENTRED TABS — toggles and the process video sit in the middle */
 .m2d-toggles { justify-content: center; }
 .m2d-panel .m2d-explain { margin: 0 auto; }
+
+/* BODY MUSEUM — still hero + portrait process */
+.body-museum-project .ai-project-still.body-museum-hero {
+    display: block; width: 100%; max-width: 420px; height: auto;
+    aspect-ratio: 1 / 1; object-fit: contain; object-position: center;
+    background: #f7f7f5; margin: 0 auto; border-radius: 4px;
+}
+.body-museum-process { max-width: 280px; }
+.body-museum-process video {
+    aspect-ratio: 9 / 16; object-fit: cover;
+}
+@media (max-width: 900px) {
+    .body-museum-project { grid-template-columns: 1fr; gap: 28px; }
+}
+
+/* SURVIWAL — still frame hero */
+.surviwal-project .ai-project-still {
+    display: block; width: 100%; max-width: 560px; height: auto;
+    aspect-ratio: 16 / 9; object-fit: cover; object-position: top center;
+    background: #f7f7f5; margin: 0 auto; border-radius: 4px;
+}
+.surviwal-project .ai-project-title { color: #111; }
+.surviwal-project em { font-style: italic; color: #111; }
+@media (max-width: 900px) {
+    .surviwal-project { grid-template-columns: 1fr; gap: 28px; }
+}
