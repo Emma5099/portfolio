@@ -328,7 +328,7 @@ document.addEventListener('DOMContentLoaded', () => {
         el.style.transitionDelay = `${i * 0.1}s`;
     });
     document.querySelectorAll('.ai-project-item').forEach((el, i) => {
-        el.classList.add('reveal');
+        el.classList.add(i % 2 === 0 ? 'reveal-left' : 'reveal-right');
         el.style.transitionDelay = `${i * 0.1}s`;
     });
     document.querySelectorAll('.ai-profile-links').forEach(el => el.classList.add('reveal'));

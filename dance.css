@@ -1,7 +1,7 @@
 /* ═══════════════════════════════════════════════════
    MUSIC2DANCE — from data to dance, four clips in a row
 ═══════════════════════════════════════════════════ */
-.m2d-strip { grid-column: 1 / -1; width: 100%; margin-top: clamp(20px, 4vh, 40px); }
+.m2d-strip { flex: 1 1 100%; width: 100%; margin-top: clamp(20px, 4vh, 40px); }
 .m2d-label {
     font-family: 'Space Mono', ui-monospace, Menlo, monospace;
     font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: #141414;
@@ -168,7 +168,7 @@
 
 @media (max-width: 900px) {
     .body-museum-project,
-    .surviwal-project { grid-template-columns: 1fr; gap: 28px; }
+    .surviwal-project { gap: 28px; }
     .body-museum-project .ai-project-video-wrap video.body-museum-hero,
     .surviwal-project .ai-project-video-wrap { max-width: none; }
     .ai-projects > .body-museum-project + .surviwal-project { margin-top: -24px; }
