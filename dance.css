@@ -36,14 +36,14 @@
 
 /* final result: square video in the project */
 .ai-project-video-wrap video.m2d-final {
-    display: block; width: 100%; max-width: 400px; height: auto;
-    aspect-ratio: 1 / 1; object-fit: cover; background: #000; margin: 0 auto;
+    display: block; width: 100%; max-width: 340px; height: auto;
+    aspect-ratio: 3 / 4; object-fit: cover; background: #000; margin: 0 auto;
 }
 
 /* SILENCE IN MANHATTAN */
 .sim-project .ai-project-video-wrap video {
-    display: block; width: 100%; max-width: 400px; height: auto;
-    aspect-ratio: 1 / 1; object-fit: cover; background: #000; margin: 0 auto;
+    display: block; width: 100%; max-width: 560px; height: auto;
+    aspect-ratio: 3 / 2; object-fit: cover; background: #000; margin: 0 auto;
 }
 .sim-project .ai-project-title { color: #111; }
 .sim-project em { font-style: italic; color: #111; }
@@ -65,7 +65,7 @@
 
 /* SIM RESULT — square like the others */
 .sim-project .ai-project-video-wrap video.sim-result {
-    aspect-ratio: 1 / 1; max-width: 400px; object-fit: cover;
+    aspect-ratio: 3 / 2; max-width: 560px; object-fit: cover;
 }
 
 /* TOGGLES — two quiet links side by side, panels open underneath */
