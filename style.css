@@ -370,9 +370,10 @@ body.light-theme .bar { background: #1a1a1a; }
 /* Portrait image */
 .about-portrait-col {
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     justify-content: center;
-    padding-top: 10px;
+    align-self: center;
+    padding-top: 0;
 }
 
 .about-portrait-caption {
@@ -390,9 +391,13 @@ body.light-theme .bar { background: #1a1a1a; }
 
 .about-profile-img {
     width: 100%;
-    max-width: 420px;
+    max-width: 360px;
     height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center;
     display: block;
+    margin: 0 auto;
     border-radius: 2px;
     box-shadow: 0 12px 48px rgba(0,0,0,0.6);
 }
